@@ -21,7 +21,18 @@ trait TargetLanguageFieldsTrait {
       '#options' => $options,
       '#description' => $this->t('Select at least one language different from the source language.'),
     ];
-    $defaults = ['en' => 'US', 'zh-hans' => 'CN', 'ja' => 'JP', 'fr' => 'FR', 'ko' => 'KR', 'ru' => 'RU'];
+    $defaults = [
+      'en' => 'US',
+      'zh-hans' => 'CN',
+      'ja' => 'JP',
+      'fr' => 'FR',
+      'ko' => 'KR',
+      'ru' => 'RU',
+      'pt' => 'PT',
+      'it' => 'IT',
+      'es' => 'ES',
+      'de' => 'DE',
+    ];
     $form['markets'] = [
       '#type' => 'details',
       '#title' => $this->t('Target markets'),
